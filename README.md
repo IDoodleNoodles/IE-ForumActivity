@@ -1,2 +1,2 @@
 # IE-ForumActivity
-Industry Elective forum activity with hopefully less bullshit
+Industry Elective react forum activity with hopefully less bullshit
